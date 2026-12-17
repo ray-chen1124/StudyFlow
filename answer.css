@@ -1,0 +1,14 @@
+.answer{line-height:1.85;overflow-wrap:anywhere;overflow-x:auto;max-width:100%}
+.answer :is(h1,h2,h3,h4,h5,h6){font-size:18px;line-height:1.5;color:#403798;margin:1em 0 .4em}
+.answer strong{font-size:inherit;letter-spacing:normal;color:#252957}
+.answer p,.answer ul,.answer ol{margin:.5em 0}
+.answer ul,.answer ol{padding-left:1.55em}
+.answer li::marker{color:#6655cb}
+.answer blockquote{margin:10px 0;padding:3px 14px;border-left:3px solid #9686ef;background:#f7f6ff}
+.answer .katex{font-size:1.1em;overflow-wrap:normal}
+.answer .katex-display{overflow:auto;padding:12px;background:#f6f7fc;border-radius:10px}
+.answer pre{background:#eef0f7;padding:12px;border-radius:10px;white-space:pre;overflow:auto}
+.answer table{border-collapse:collapse;display:block;overflow:auto}
+.answer td,.answer th{border:1px solid #dddfee;padding:6px 10px}
+.answer th{background:#efedff}
+.answer hr{border:0;border-top:1px solid #dddfee}
